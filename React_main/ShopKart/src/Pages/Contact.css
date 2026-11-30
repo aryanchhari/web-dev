@@ -1,0 +1,57 @@
+.contact-section {
+  background-color: #f5f7f8;
+  color: #0f172a;
+}
+
+.contact-card {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.contact-icon {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-icon-image {
+  width: 23px;
+  height: 23px;
+  object-fit: contain;
+}
+
+.contact-link {
+  color: #0f172a;
+  text-decoration: none;
+}
+
+.contact-link:hover {
+  color: #009e98;
+}
+
+.contact-map {
+  height: 200px;
+  border: 0;
+  display: block;
+}
+
+.contact-social {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-social-image {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.contact-social:hover {
+  background-color: #e0eeee;
+}
