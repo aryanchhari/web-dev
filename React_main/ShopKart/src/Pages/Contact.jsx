@@ -39,20 +39,22 @@ function Contact() {
                   <img src="/icons/location.png" alt="" className="contact-icon-image" />
                 </div>
                 <div>
-                  <h5 className="fw-bold mb-2">Visit our office</h5>
-                  <p className="text-secondary small mb-3">Come say hello at our office.</p>
+                  <h5 className="fw-bold mb-2">Visit our location</h5>
+                  <p className="text-secondary small mb-3">Sample location for this project.</p>
                   <p className="small fw-bold mb-0">
-                    123 Shopping Street,<br />
-                    Bangalore, Karnataka 560001
+                    Itvedant Education, 1st Floor,<br />
+                    Bhandarkar Bhavan, S.V. Road,<br />
+                    Opp. Borivali Railway Station,<br />
+                    Borivali West, Mumbai 400092
                   </p>
                 </div>
               </div>
 
-              {/* Map - sample city location */}
+              {/* Map - sample location for the project */}
               <iframe
                 className="contact-map w-100 rounded-3"
-                src="https://maps.google.com/maps?q=Bengaluru%2C%20Karnataka%2C%20India&t=&z=12&ie=UTF8&iwloc=&output=embed"
-                title="Map of Bangalore, Karnataka"
+                src="https://maps.google.com/maps?q=Itvedant%20Education%2C%20Bhandarkar%20Bhavan%2C%20Borivali%20West%2C%20Mumbai%2C%20Maharashtra%20400092%2C%20India&z=17&output=embed"
+                title="Map of Itvedant Education, Borivali West, Mumbai"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 allowFullScreen
