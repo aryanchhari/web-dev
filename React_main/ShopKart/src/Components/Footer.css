@@ -64,6 +64,7 @@
 
 a.footer-link:hover {
   color: #0ab3a6;
+  cursor: pointer;
 }
 
 .footer-payments {

@@ -43,7 +43,7 @@ function About() {
             to make shopping easier, better, and more delightful for you.
           </p>
           <div className="about-buttons">
-            <Link to="/products" className="about-shop-btn">Shop now &nbsp; →</Link>
+            <Link to="/products" className="about-shop-btn">Shop now <span className="Arrow">→</span></Link>
             <a href="#brands" className="about-learn-btn">Learn more</a>
           </div>
           <p className="about-tagline">Shop Smarter, Live Better</p>

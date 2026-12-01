@@ -3,7 +3,7 @@ import './eventlec.css'
 
 function Eventlec() {
 
-    const [message, setMessage] = useState("Try the buttons below");
+    const [message, setMessage] = useState("Buttons");
 
     function btnclick() {
         alert("Mouse Hovered");
@@ -51,7 +51,7 @@ function Eventlec() {
 
     return(
         <>
-            <h2>React Events</h2>
+            <h2>Welcome to my react button pafg</h2>
             <p>{message}</p>
 
             <button onMouseOver={btnclick} className="HI">Mouse Hovered</button>
@@ -84,8 +84,25 @@ function Eventlec() {
             <br />
 
             <button onClick={resetMessage} className="HI">Reset Message</button>
+            <br />
+
+            <button className="HI" onClick={()=>alert("This is an inline function")}>Inline on CLick</button> <br />
+            <button className="HI" onClick={()=>setMessage("Replace the document write")}>Document.write</button>
         </>
     )
 }
 
+// Types of Hooks 
+// Use state - stores component state
+//useeffect - runds side effects
+//usecontext reads shared context
+//useref stores a mutable value or refrence a DOM element
+//usememo memorizes a calculated value 
+//usecallback memorize a function
+//usereducer manages more complex state transistion
+//customehooks reusable logic buit from other hook
+//
+//
+//
+//
 export default Eventlec

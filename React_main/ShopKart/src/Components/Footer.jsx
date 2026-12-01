@@ -31,7 +31,7 @@ function Footer() {
             <Link className="footer-link" to="/contact">Contact Us</Link>
             <span className="footer-link">FAQs</span>
             <span className="footer-link">Shipping Policy</span>
-            <span className="footer-link">Returns &amp; Refunds</span>
+            <span className="footer-link">Returns & Refunds</span>
             <span className="footer-link">Track Order</span>
           </section>
 
@@ -40,7 +40,7 @@ function Footer() {
             <Link className="footer-link" to="/about">About Us</Link>
             <span className="footer-link">Careers</span>
             <span className="footer-link">Privacy Policy</span>
-            <span className="footer-link">Terms &amp; Conditions</span>
+            <span className="footer-link">Terms & Conditions</span>
             <span className="footer-link">Sell on ShopKart</span>
           </section>
 

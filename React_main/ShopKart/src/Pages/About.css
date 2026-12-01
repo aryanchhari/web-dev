@@ -16,6 +16,10 @@
   max-width: 580px;
 }
 
+.Arrow {
+  margin-left: 10px;
+}
+
 .about-label {
   display: flex;
   align-items: center;
@@ -103,6 +107,8 @@
   font-style: italic;
   color: #53717d;
   margin-bottom: 8px;
+  transform: rotate(-2deg);
+  position: relative;
 }
 
 .about-tagline-line {
@@ -110,6 +116,7 @@
   height: 2px;
   background-color: #009e98;
   margin-left: 20px;
+  transform: rotate(-8deg);
 }
 
 /* Trusted Brands */
@@ -120,7 +127,7 @@
 }
 
 .brands-title {
-  color: #082638;
+  color: black;
   font-size: 28px;
   font-weight: 800;
   margin-bottom: 8px;
@@ -137,11 +144,13 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  transition: 0.4s;
 }
 
 .brand-item {
   width: 10%;
   padding: 14px 10px;
+  transition: 0.4s;
 }
 
 .brand-logo {
@@ -149,6 +158,12 @@
   max-width: 110px;
   height: 55px;
   object-fit: contain;
+  transition: 0.4s;
+}
+
+.brand-item :hover {
+  transform: scale(1.2);
+  transition: 0.3s;
 }
 
 @media (max-width: 992px) {
