@@ -4,12 +4,17 @@ import React from "react";
 // import Useeffectlec from "./Useeffectlec";
 import ContextLec from "./ContextLec";
 import Reducerlec from "./reducerrlec";
+import Memomo from "./Memomo";
+import Refdess from "./Refdess";
+import Callbackkkk from "./Callbackkkk";
+import Conren from "./Conren";
 
 function App() {
   return (
     <>
-      <ContextLec />
-      <Reducerlec />
+      
+      
+      <Conren />
     </>
   );
 }
