@@ -1,0 +1,22 @@
+.reducer-box {
+    background-color: whitesmoke;
+    border: 1px solid lightgray;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.reducer-btn {
+    background-color: royalblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.reducer-btn:hover {
+    background-color: blue;
+}

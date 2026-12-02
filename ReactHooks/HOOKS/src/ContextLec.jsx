@@ -1,23 +1,26 @@
-import {useContext} from "react";
-import {createContext} from "react";
+import { createContext, useContext } from "react";
+import "./ContextLec.css";
+
 const MyContext = createContext();
-function ENIP(){
+
+function DisplayName() {
     const value = useContext(MyContext);
-    return(
-        <h1> my name is
-            {value}
-        </h1>
-    )
+
+    return (
+        <h2>My name is {value}</h2>
+    );
 }
 
-function ChildComponent(){
-    return(
-        
-        <MyContext.Provider value="Aryan">
-            <ENIP />
-        </MyContext.Provider>
-        
-    )
+function ContextLec() {
+    return (
+        <div className="context-box">
+            <h1>useContext Demo</h1>
+
+            <MyContext.Provider value="Aryan">
+                <DisplayName />
+            </MyContext.Provider>
+        </div>
+    );
 }
 
-export default ChildComponent;
+export default ContextLec;
