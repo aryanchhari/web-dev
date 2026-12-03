@@ -1,7 +1,104 @@
+body {
+    margin: 0;
+}
+
 .website {
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.60), rgba(0, 0, 0, 0.60)), url('/hero-bg.png');
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, sans-serif;
+    color: white;
     display: flex;
-    flex-direction: row;
-    height: 100vh;
-    width: 100vw;
-    justify-content: space-around;
+    flex-direction: column;
+}
+
+.Nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 12%;
+}
+
+.brand {
+    margin: 0;
+    font-size: 25px;
+    text-transform: uppercase;
+}
+
+.red {
+    color: #ff3159;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.nav-links a:hover {
+    color: #ff3159;
+}
+
+.hero {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 40px 0 80px;
+}
+
+.hero-text {
+    margin-left: 25%;
+    margin-right: 20px;
+}
+
+.hero-text h1 {
+    font-size: 58px;
+    margin: 0;
+    line-height: 1.15;
+}
+
+.portfolio-btn {
+    display: inline-block;
+    border: 2px solid #ff3159;
+    color: #ff3159;
+    padding: 14px 35px;
+    margin-top: 30px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.portfolio-btn:hover {
+    background-color: #ff3159;
+    color: white;
+}
+
+@media (max-width: 850px) {
+    .Nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-text {
+        margin-left: 10%;
+    }
+
+    .hero-text h1 {
+        font-size: 40px;
+    }
 }
