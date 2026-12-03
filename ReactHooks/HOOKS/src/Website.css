@@ -102,3 +102,19 @@ body {
         font-size: 40px;
     }
 }
+
+.website-page {
+    flex: 1;
+    padding: 60px 20px;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.website-page h1 {
+    font-size: 40px;
+    color: #ff3159;
+}
+
+.website-page p {
+    font-size: 18px;
+}
