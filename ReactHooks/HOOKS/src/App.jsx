@@ -8,13 +8,16 @@ import Memomo from "./Memomo";
 import Refdess from "./Refdess";
 import Callbackkkk from "./Callbackkkk";
 import Conren from "./Conren";
+import Terneryconren from "./Terneryconren";
+import Website from "./Website";
 
 function App() {
   return (
     <>
       
       
-      <Conren />
+      <Website   />
+
     </>
   );
 }

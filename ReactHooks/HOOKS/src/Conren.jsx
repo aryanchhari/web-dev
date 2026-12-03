@@ -16,3 +16,5 @@ function ConditionalRendering() {
 }
 
 export default ConditionalRendering;
+
+// This component demonstrates conditional rendering in React. It checks if the user is present and displays a welcome message if they are, or prompts them to log in if they are not.
