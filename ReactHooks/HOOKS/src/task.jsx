@@ -1,24 +1,26 @@
-import React, { useState } from 'react';
+import { useState } from "react";
+import "./task.css";
 
 function AddTwoNumbers() {
-  const [num1, setNum1] = useState('');
-  const [num2, setNum2] = useState('');
-  const [sum, setSum] = useState(null);
+  const [num1, setNum1] = useState("");
+  const [num2, setNum2] = useState("");
+  const [result, setResult] = useState(null);
 
-  const handleAdd = () => {
-    const result = Number(num1) + Number(num2);
-    setSum(result);
-  };
+  function add() {
+    setResult(Number(num1) + Number(num2));
+  }
 
   return (
-    <div>
+    <div className="task">
+      <h2>Add Two Numbers</h2>
+
       <input
         type="number"
         placeholder="Enter first number"
         value={num1}
         onChange={(e) => setNum1(e.target.value)}
       />
-      
+
       <input
         type="number"
         placeholder="Enter second number"
@@ -26,9 +28,11 @@ function AddTwoNumbers() {
         onChange={(e) => setNum2(e.target.value)}
       />
 
-      <button onClick={handleAdd}>Add</button>
+      <button onClick={add} disabled={num1 === "" || num2 === ""}>
+        Add
+      </button>
 
-      {sum !== null && <h3>Result: {sum}</h3>}
+      {result !== null && <h3>Result: {result}</h3>}
     </div>
   );
 }
