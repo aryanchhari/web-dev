@@ -79,3 +79,10 @@ function Website() {
 }
 
 export default Website;
+
+// Node mod - contains all the dependenced and packages requierd for the project or installed here
+//My app - Entire react appliation 
+// Public - Stores Static files like images, index.html and favicon icons,
+// Src - Stores all the soruce code of the project like compenenets,
+// Packake.json conatain all the depecndencies like react and react router and react dom
+
